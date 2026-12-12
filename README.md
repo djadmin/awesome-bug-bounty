@@ -536,6 +536,7 @@ A comprehensive curated list of Bug Bounty Programs and write-ups from the Bug B
 
 ## Aggregators
 
+- [awesome-live-bounty](https://github.com/Fuma2514/awesome-live-bounty)
 - [BountyHQ](https://bountyhq.secapps.com/)
 
 ## License
