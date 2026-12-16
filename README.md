@@ -537,6 +537,7 @@ A comprehensive curated list of Bug Bounty Programs and write-ups from the Bug B
 ## Aggregators
 
 - [BountyHQ](https://bountyhq.secapps.com/)
+- [Vulns](https://vulns.today/) - searchable archive of publicly disclosed HackerOne and Bugcrowd reports, by bug class, program and year
 
 ## License
 
