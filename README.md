@@ -537,6 +537,7 @@ A comprehensive curated list of Bug Bounty Programs and write-ups from the Bug B
 ## Aggregators
 
 - [BountyHQ](https://bountyhq.secapps.com/)
+- [Keiko Bug Bounty Self-Hosted Program](https://github.com/keiko-research/Bug-Bounty-SelfHosted-Program) - Self-hosted bug bounty programs with reward tables, verified on official pages, USD only.
 
 ## License
 
