@@ -28,6 +28,7 @@ A comprehensive curated list of Bug Bounty Programs and write-ups from the Bug B
 - [pwndizzle.blogspot.in](http://pwndizzle.blogspot.in/)  -  by [Alex Davies](https://twitter.com/pwndizzle)
 - [c0rni3sm.blogspot.in](http://c0rni3sm.blogspot.in/)  -  by [yappare](https://twitter.com/yappare)
 - [exploit.co.il/blog](http://exploit.co.il/blog/)  -  by [Shai rod](https://twitter.com/NightRang3r)
+- [hackerbane.com/case-studies](https://hackerbane.com/case-studies) - by [Hackerbane](https://hackerbane.com)
 - [ibreak.software](https://ibreak.software/)  -  by [Riyaz Ahemed Walikar](https://twitter.com/riyazwalikar)
 - [panchocosil.blogspot.in](http://panchocosil.blogspot.in/)  -  by [Francisco Correa](https://twitter.com/@panchocosil)
 - [breakingmesh.blogspot.in](http://breakingmesh.blogspot.in/)  -  by [Sahil Sehgal](https://twitter.com/xXSehgalXx)
@@ -37,7 +38,6 @@ A comprehensive curated list of Bug Bounty Programs and write-ups from the Bug B
 - [websecuritylog.com](http://www.websecuritylog.com/)  -  by [jitendra jaiswal](https://twitter.com/jeetjaiswal22)
 - [medium.com/@ajdumanhug](https://medium.com/@ajdumanhug) - by [Allan Jay Dumanhug](https://www.twitter.com/ajdumanhug)
 - [Web Hacking 101](https://leanpub.com/web-hacking-101) - by [Peter Yaworski](https://twitter.com/yaworsk)
-- [hackerbane.com/case-studies](https://hackerbane.com/case-studies) - Commit-pinned security writeups and merged fixes (NASA F Prime, Google ADK, AWS Labs, OpenAI Codex, Mistral, Ethereum clients) by [Hackerbane](https://hackerbane.com)
 
 
 ### Platforms
